@@ -79,3 +79,7 @@ The included champion finished 200 of 200 unseen courses on level 5.
 
 The idea and the genetic algorithm follow [Applying_EANNs](https://github.com/ArztSamuel/Applying_EANNs) by
 Samuel Arzt.
+
+## License
+
+[MIT](LICENSE)
